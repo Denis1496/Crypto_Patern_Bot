@@ -1,0 +1,291 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Program/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.Configuration.Json": "11.0.0-preview.6.26359.118"
+        },
+        "runtime": {
+          "Program.dll": {}
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces/11.0.0-preview.6.26359.118": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.Primitives": "11.0.0-preview.6.26359.118"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Abstractions/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "11.0.0-preview.6.26359.118"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.FileExtensions/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.FileProviders.Physical": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.Primitives": "11.0.0-preview.6.26359.118"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.Configuration.FileExtensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Json/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.Configuration.Abstractions": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.Configuration.FileExtensions": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0-preview.6.26359.118",
+          "System.Text.Json": "11.0.0-preview.6.26359.118"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Extensions.Configuration.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Abstractions/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "11.0.0-preview.6.26359.118"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.FileProviders.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Physical/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.FileSystemGlobbing": "11.0.0-preview.6.26359.118",
+          "Microsoft.Extensions.Primitives": "11.0.0-preview.6.26359.118"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.FileProviders.Physical.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileSystemGlobbing/11.0.0-preview.6.26359.118": {
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.FileSystemGlobbing.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "Microsoft.Extensions.Primitives/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "System.Memory": "4.6.3",
+          "System.Runtime.CompilerServices.Unsafe": "6.1.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.Primitives.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "System.Buffers/4.6.1": {},
+      "System.IO.Pipelines/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "System.Buffers": "4.6.1",
+          "System.Memory": "4.6.3",
+          "System.Threading.Tasks.Extensions": "4.6.3"
+        },
+        "runtime": {
+          "lib/netstandard2.0/System.IO.Pipelines.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "System.Memory/4.6.3": {},
+      "System.Runtime.CompilerServices.Unsafe/6.1.2": {},
+      "System.Text.Encodings.Web/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "System.Buffers": "4.6.1",
+          "System.Memory": "4.6.3",
+          "System.Runtime.CompilerServices.Unsafe": "6.1.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/System.Text.Encodings.Web.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "System.Text.Json/11.0.0-preview.6.26359.118": {
+        "dependencies": {
+          "Microsoft.Bcl.AsyncInterfaces": "11.0.0-preview.6.26359.118",
+          "System.Buffers": "4.6.1",
+          "System.IO.Pipelines": "11.0.0-preview.6.26359.118",
+          "System.Memory": "4.6.3",
+          "System.Runtime.CompilerServices.Unsafe": "6.1.2",
+          "System.Text.Encodings.Web": "11.0.0-preview.6.26359.118",
+          "System.Threading.Tasks.Extensions": "4.6.3"
+        },
+        "runtime": {
+          "lib/netstandard2.0/System.Text.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.36018"
+          }
+        }
+      },
+      "System.Threading.Tasks.Extensions/4.6.3": {}
+    }
+  },
+  "libraries": {
+    "Program/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Bcl.AsyncInterfaces/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IPkzc5UR3XRngwTthfHNBd2+LIsAy6W8/mXumGEleaDGtCFzBAJdGHJlXvaY1P7pfvq8dCZqxDWcodpl8bpG8w==",
+      "path": "microsoft.bcl.asyncinterfaces/11.0.0-preview.6.26359.118",
+      "hashPath": "microsoft.bcl.asyncinterfaces.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OYs4no/Sa4J7yO5rkhCmJS0FjVhp1WyWKyLMEqX2N5oVgBIq6n42PNKN3t6ySQ8hnA+bgrb73JKVv5+isfzhdA==",
+      "path": "microsoft.extensions.configuration/11.0.0-preview.6.26359.118",
+      "hashPath": "microsoft.extensions.configuration.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Abstractions/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-leaKs9Ikr0X/1PiCQn9hQFdIXcm5ABXh665pZ9vlA83SzI1Cq2NfmrHbfylmcp+wjpKk86xWGUYCAZrw8HPGZA==",
+      "path": "microsoft.extensions.configuration.abstractions/11.0.0-preview.6.26359.118",
+      "hashPath": "microsoft.extensions.configuration.abstractions.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.FileExtensions/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Up/XytNIaW3PYea2BJUvzy9asba04XSAd29XvV+i0HOfFTRMmJpVt4gYPX1CPl2rFprOonIlKdtHBId9E6mMGA==",
+      "path": "microsoft.extensions.configuration.fileextensions/11.0.0-preview.6.26359.118",
+      "hashPath": "microsoft.extensions.configuration.fileextensions.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Json/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8vfAYVNmSWzspc7SGt2rLebD151W394CmHgLTT4alpuMO43HHs8U8iULv9quVyolgXydRDQEjIDCC1HsvEP84w==",
+      "path": "microsoft.extensions.configuration.json/11.0.0-preview.6.26359.118",
+      "hashPath": "microsoft.extensions.configuration.json.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Abstractions/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-p95vos7104l9/72YunvHxqH1nImWMRbQm3i1QHLDa42Tnt/kBqSFQIlYggxkZ/bYOjkYM2YoPFk7If00oYQZEQ==",
+      "path": "microsoft.extensions.fileproviders.abstractions/11.0.0-preview.6.26359.118",
+      "hashPath": "microsoft.extensions.fileproviders.abstractions.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Physical/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-z/9Ky5kHZtZ7XxjTp3dcYbHMZPrXmlIdIxBSlqz7GBFE3B52vvOvzZVqh/Ok+5qrQiOmYrKBVymZw/ubTy6VSA==",
+      "path": "microsoft.extensions.fileproviders.physical/11.0.0-preview.6.26359.118",
+      "hashPath": "microsoft.extensions.fileproviders.physical.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileSystemGlobbing/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-x1h9+GY76oy+ZUj+68TSs3NrdPLw9m9RdEqXIv/60msRgCL1EbCn46KvRMUdMSg+ikyhCsImlz7k0Tpp1bvYag==",
+      "path": "microsoft.extensions.filesystemglobbing/11.0.0-preview.6.26359.118",
+      "hashPath": "microsoft.extensions.filesystemglobbing.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Primitives/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Et3hznMdXYvSqGfktCQWkNB5RtcsfxJ9EEAHzfGJ+Gwo6NdLo2eCUYLFqIpeJXgtxbqhf1Ot0SrrXD3ZoBSWAg==",
+      "path": "microsoft.extensions.primitives/11.0.0-preview.6.26359.118",
+      "hashPath": "microsoft.extensions.primitives.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "System.Buffers/4.6.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-N8GXpmiLMtljq7gwvyS+1QvKT/W2J8sNAvx+HVg4NGmsG/H+2k/y9QI23auLJRterrzCiDH+IWAw4V/GPwsMlw==",
+      "path": "system.buffers/4.6.1",
+      "hashPath": "system.buffers.4.6.1.nupkg.sha512"
+    },
+    "System.IO.Pipelines/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qDGdc047Q+/05wXao93UXAWiE2HzinQA1+bbIC3ZmupgQck0xAbAKd+JozycH+x8BJNmbhVAlnW8mCry5MkTbA==",
+      "path": "system.io.pipelines/11.0.0-preview.6.26359.118",
+      "hashPath": "system.io.pipelines.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "System.Memory/4.6.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qdcDOgnFZY40+Q9876JUHnlHu7bosOHX8XISRoH94fwk6hgaeQGSgfZd8srWRZNt5bV9ZW2TljcegDNxsf+96A==",
+      "path": "system.memory/4.6.3",
+      "hashPath": "system.memory.4.6.3.nupkg.sha512"
+    },
+    "System.Runtime.CompilerServices.Unsafe/6.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2hBr6zdbIBTDE3EhK7NSVNdX58uTK6iHW/P/Axmm9sl1xoGSLqDvMtpecn226TNwHByFokYwJmt/aQQNlO5CRw==",
+      "path": "system.runtime.compilerservices.unsafe/6.1.2",
+      "hashPath": "system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512"
+    },
+    "System.Text.Encodings.Web/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JsFzVzexPWsKpleXWQGn2jbF23jJ00dIos77OQnz9+bFqHV13eFTT51DlR0YRwVawy7A3Bo+ZTm8CGpw3YhV2A==",
+      "path": "system.text.encodings.web/11.0.0-preview.6.26359.118",
+      "hashPath": "system.text.encodings.web.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "System.Text.Json/11.0.0-preview.6.26359.118": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/zmidWu5grlcGtZzzjq1sScPhvBgyPxMmIEF7+1vUBXMIY1brvqIPvquO81vW8AK8mchM2ZgMhFfHaw0DyegHA==",
+      "path": "system.text.json/11.0.0-preview.6.26359.118",
+      "hashPath": "system.text.json.11.0.0-preview.6.26359.118.nupkg.sha512"
+    },
+    "System.Threading.Tasks.Extensions/4.6.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7sCiwilJLYbTZELaKnc7RecBBXWXA+xMLQWZKWawBxYjp6DBlSE3v9/UcvKBvr1vv2tTOhipiogM8rRmxlhrVA==",
+      "path": "system.threading.tasks.extensions/4.6.3",
+      "hashPath": "system.threading.tasks.extensions.4.6.3.nupkg.sha512"
+    }
+  }
+}
