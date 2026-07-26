@@ -26,3 +26,4 @@ C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\refi
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\Program.pdb
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\Program.genruntimeconfig.cache
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\ref\Program.dll
+C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\Program.sourcelink.json

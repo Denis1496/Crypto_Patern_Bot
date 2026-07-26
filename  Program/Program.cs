@@ -1,4 +1,5 @@
-﻿using CryptoPatternBot.Models;
+﻿using CryptoPatternBot.ConsoleUI;
+using CryptoPatternBot.Models;
 using CryptoPatternBot.Services;
 using Microsoft.Extensions.Configuration;
 namespace CryptoPatternBot;
@@ -16,33 +17,27 @@ class Program
         }
 
         HttpClient client = new HttpClient();
-        
-        CoinGeckoService service = new CoinGeckoService(client, apiKey);
 
-        var prices = await service.GetPricesAsync("bitcoin");
+        CoinGeckoService service =
+            new CoinGeckoService(client, apiKey);
 
-        Console.WriteLine("Получено цен: " + prices.Count);
+        List<PricePoint> prices =
+            await service.GetPricesAsync("bitcoin");
 
-        PatternAnalyzer analyzer = new PatternAnalyzer();
+        PatternAnalyzer analyzer =
+            new PatternAnalyzer();
 
-        PatternResult pattern = analyzer.FindDoubleBottom(prices);
+        PatternResult pattern =
+            analyzer.FindDoubleBottom(prices);
 
-        if (!pattern.IsFound)
-        {
-            Console.WriteLine("Паттерн не найден.");
-            return;
-        }
+        TradeCalculator calculator =
+            new TradeCalculator();
 
-        TradeCalculator calculator = new TradeCalculator();
-
-        pattern.MatchPercentage = calculator.CalculateMatchPercentage(prices, pattern);
+        pattern.MatchPercentage =
+            calculator.CalculateMatchPercentage(prices, pattern);
 
         calculator.CalculateTradeLevels(prices, pattern);
 
-        Console.WriteLine();
-        Console.WriteLine("Паттерн найден!");
-        Console.WriteLine($"Совпадение: {pattern.MatchPercentage:F2}%");
-        Console.WriteLine($"Вход: {pattern.EntryPrice}");
-        Console.WriteLine($"Выход: {pattern.TargetPrice}");
+        ReportPrinter.Print(prices, pattern);
     }
 }
