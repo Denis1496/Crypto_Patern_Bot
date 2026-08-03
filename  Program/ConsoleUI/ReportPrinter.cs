@@ -13,18 +13,7 @@ public class ReportPrinter
         Console.WriteLine("                 CRYPTO PATTERN BOT");
         Console.WriteLine("==============================================================");
         Console.WriteLine();
-
-        if (!pattern.IsFound)
-        {
-            Console.ForegroundColor = ConsoleColor.Red;
-
-            Console.WriteLine("Паттерн Double Bottom не найден.");
-
-            Console.ResetColor();
-
-            return;
-        }
-
+        
         PricePoint firstBottom = prices[pattern.FirstBottomIndex];
         PricePoint peak = prices[pattern.PeakIndex];
         PricePoint secondBottom = prices[pattern.SecondBottomIndex];

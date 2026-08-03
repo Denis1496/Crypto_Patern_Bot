@@ -7,7 +7,6 @@ C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Prog
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Program.runtimeconfig.json
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Program.dll
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Program.pdb
-C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
@@ -16,9 +15,6 @@ C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Micr
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
-C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\System.IO.Pipelines.dll
-C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\System.Text.Encodings.Web.dll
-C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\System.Text.Json.dll
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\Program.csproj.AssemblyReference.cache
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\Program.csproj.Up2Date
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\Program.dll
@@ -27,3 +23,9 @@ C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\Prog
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\Program.genruntimeconfig.cache
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\ref\Program.dll
 C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\obj\Debug\net8.0\Program.sourcelink.json
+C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Telegram.Bot.dll
+C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\appsettings.json
+C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Denis14\RiderProjects\Crypto_Pattern_Bot\ Program\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll

@@ -1,20 +1,47 @@
-﻿using CryptoPatternBot.Models;
+﻿using System.Diagnostics;
+using CryptoPatternBot.Models;
 
-namespace CryptoPatternBot.Services;
+namespace Program.Services;
 
 public class PatternAnalyzer
 {
-    private const int Order = 5;
+    private readonly int _order;
+    public PatternAnalyzer(int order = 12)
+    {
+        if(order < 1) throw new ArgumentException("Order must be at least 12");
+        _order = order;
+    }
 
     public PatternResult FindDoubleBottom(List<PricePoint> prices)
     {
         PatternResult result = new PatternResult();
 
-        if (prices.Count < Order * 2)
+        if (prices.Count < _order * 2 + 1) // Чтобы определить, является ли точка локальным минимумом, мы сравниваем её с 12 соседями слева и 12 соседями справа
             return result;
 
         List<int> minima = FindLocalMinima(prices);
         List<int> maxima = FindLocalMaxima(prices);
+        // ===== ОТЛАДКА =====
+        Console.WriteLine($"Минимумов найдено: {minima.Count}");
+        Console.WriteLine($"Максимумов найдено: {maxima.Count}");
+        Console.WriteLine();
+        Console.WriteLine("Минимумы:");
+
+        foreach (int index in minima)
+        {
+            Console.WriteLine($"{index} | {prices[index].Time:dd.MM.yyyy} | {prices[index].Price}");
+        }
+
+        Console.WriteLine();
+        Console.WriteLine("Максимумы:");
+
+        foreach (int index in maxima)
+        {
+            Console.WriteLine($"{index} | {prices[index].Time:dd.MM.yyyy} | {prices[index].Price}");
+        }
+
+        Console.WriteLine();
+// ===================
 
         for (int i = 0; i < minima.Count - 1; i++)
         {
@@ -23,7 +50,7 @@ public class PatternAnalyzer
 
             if (!WasPriceFalling(prices, first))
                 continue;
-
+            
             int peak = FindPeakBetween(maxima, first, second);
 
             if (peak == -1)
@@ -32,10 +59,9 @@ public class PatternAnalyzer
             decimal firstPrice = prices[first].Price;
             decimal secondPrice = prices[second].Price;
 
-            decimal difference =
-                Math.Abs(firstPrice - secondPrice) / firstPrice;
+            decimal difference = Math.Abs(firstPrice - secondPrice) / firstPrice;
 
-            if (difference < 0.05m)
+            if (difference < 0.1m) // difference можно изменить в зависимости от полученных результатов, когда поймем что такакая разница оптимальна
             {
                 result.IsFound = true;
                 result.FirstBottomIndex = first;
@@ -51,13 +77,13 @@ public class PatternAnalyzer
 
     private List<int> FindLocalMinima(List<PricePoint> prices)
     {
-        List<int> minima = new();
+        List<int> minima = new List<int>();
 
-        for (int i = Order; i < prices.Count - Order; i++)
+        for (int i = _order; i < prices.Count - _order; i++)
         {
             bool isMinimum = true;
 
-            for (int j = i - Order; j <= i + Order; j++)
+            for (int j = i - _order; j <= i + _order; j++)
             {
                 if (j == i)
                     continue;
@@ -80,11 +106,11 @@ public class PatternAnalyzer
     {
         List<int> maxima = new();
 
-        for (int i = Order; i < prices.Count - Order; i++)
+        for (int i = _order; i < prices.Count - _order; i++)
         {
             bool isMaximum = true;
 
-            for (int j = i - Order; j <= i + Order; j++)
+            for (int j = i - _order; j <= i + _order; j++)
             {
                 if (j == i)
                     continue;
@@ -105,10 +131,10 @@ public class PatternAnalyzer
 
     private bool WasPriceFalling(List<PricePoint> prices, int index)
     {
-        if (index < Order)
+        if (index < _order)
             return false;
 
-        for (int i = index - Order; i < index; i++)
+        for (int i = index - _order; i < index; i++)
         {
             if (prices[i + 1].Price > prices[i].Price * 1.01m)
                 return false;

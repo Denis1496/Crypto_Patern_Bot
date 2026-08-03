@@ -4,9 +4,7 @@ namespace CryptoPatternBot.Services;
 
 public class TradeCalculator
 {
-    public double CalculateMatchPercentage(
-        List<PricePoint> prices,
-        PatternResult pattern)
+    public double CalculateMatchPercentage(List<PricePoint> prices, PatternResult pattern)
     {
         if (!pattern.IsFound)
             return 0;
