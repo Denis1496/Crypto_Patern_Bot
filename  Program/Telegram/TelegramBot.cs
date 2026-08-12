@@ -13,9 +13,6 @@ public class TelegramBot
 
     public async Task SendMessage(long chatId, string message)
     {
-        await _bot.SendMessage(
-            chatId: chatId,
-            text: message,
-            parseMode: ParseMode.Markdown);
+        await _bot.SendMessage(chatId: chatId, text: message, parseMode: ParseMode.Markdown);
     }
 }

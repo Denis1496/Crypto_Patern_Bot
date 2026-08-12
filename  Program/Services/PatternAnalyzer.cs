@@ -1,14 +1,14 @@
-﻿using System.Diagnostics;
-using CryptoPatternBot.Models;
+﻿using CryptoPatternBot.Models;
 
 namespace Program.Services;
 
 public class PatternAnalyzer
 {
     private readonly int _order;
+
     public PatternAnalyzer(int order = 12)
     {
-        if(order < 1) throw new ArgumentException("Order must be at least 12");
+        if (order < 1) throw new ArgumentException("Order must be at least 12");
         _order = order;
     }
 
@@ -21,27 +21,6 @@ public class PatternAnalyzer
 
         List<int> minima = FindLocalMinima(prices);
         List<int> maxima = FindLocalMaxima(prices);
-        // ===== ОТЛАДКА =====
-        Console.WriteLine($"Минимумов найдено: {minima.Count}");
-        Console.WriteLine($"Максимумов найдено: {maxima.Count}");
-        Console.WriteLine();
-        Console.WriteLine("Минимумы:");
-
-        foreach (int index in minima)
-        {
-            Console.WriteLine($"{index} | {prices[index].Time:dd.MM.yyyy} | {prices[index].Price}");
-        }
-
-        Console.WriteLine();
-        Console.WriteLine("Максимумы:");
-
-        foreach (int index in maxima)
-        {
-            Console.WriteLine($"{index} | {prices[index].Time:dd.MM.yyyy} | {prices[index].Price}");
-        }
-
-        Console.WriteLine();
-// ===================
 
         for (int i = 0; i < minima.Count - 1; i++)
         {
@@ -50,8 +29,8 @@ public class PatternAnalyzer
 
             if (!WasPriceFalling(prices, first))
                 continue;
-            
-            int peak = FindPeakBetween(maxima, first, second);
+
+            int peak = FindPeakBetween(maxima, prices, first, second);
 
             if (peak == -1)
                 continue;
@@ -143,14 +122,23 @@ public class PatternAnalyzer
         return true;
     }
 
-    private int FindPeakBetween(List<int> maxima, int first, int second)
+    private int FindPeakBetween(List<int> maxima, List<PricePoint> prices, int first, int second)
     {
+        int bestPeak = -1;
+        decimal highestPrice = decimal.MinValue;
+
         foreach (int peak in maxima)
         {
             if (peak > first && peak < second)
-                return peak;
+            {
+                if (prices[peak].Price > highestPrice)
+                {
+                    highestPrice = prices[peak].Price;
+                    bestPeak = peak;
+                }
+            }
         }
 
-        return -1;
+        return bestPeak;
     }
 }

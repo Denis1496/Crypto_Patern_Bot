@@ -17,7 +17,7 @@ public class CoinGeckoService
 
     public async Task<List<PricePoint>> GetPricesAsync(string coin)
     {
-        string url = $"https://api.coingecko.com/api/v3/coins/{coin}/market_chart?vs_currency=usd&days=30&interval=daily";
+        string url = $"https://api.coingecko.com/api/v3/coins/{coin}/market_chart?vs_currency=usd&days=180&interval=daily";
 
         // Console.WriteLine(url);
 

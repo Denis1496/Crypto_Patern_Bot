@@ -23,9 +23,7 @@ public class TradeCalculator
         return Math.Max(0, match);
     }
 
-    public void CalculateTradeLevels(
-        List<PricePoint> prices,
-        PatternResult pattern)
+    public void CalculateTradeLevels(List<PricePoint> prices, PatternResult pattern)
     {
         if (!pattern.IsFound)
             return;
@@ -39,8 +37,7 @@ public class TradeCalculator
             {
                 pattern.EntryPrice = prices[i].Price;
 
-                pattern.TargetPrice =
-                    maxBetween + (maxBetween - secondBottom);
+                pattern.TargetPrice = maxBetween + (maxBetween - secondBottom);
 
                 return;
             }

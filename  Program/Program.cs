@@ -1,5 +1,4 @@
-﻿using System.Diagnostics;
-using CryptoPatternBot.ConsoleUI;
+﻿using CryptoPatternBot.ConsoleUI;
 using CryptoPatternBot.Models;
 using CryptoPatternBot.Services;
 using Program.Services;
@@ -12,10 +11,12 @@ class Program
 {
     static async Task Main(string[] args)
     {
-        IConfiguration configuration = new ConfigurationBuilder()
+        // 1. ЗАГРУЗКА НАСТРОЕК
+        IConfiguration configuration = new ConfigurationBuilder() 
             .AddJsonFile("appsettings.json")
             .Build();
         
+        // 2. ПОЛУЧАЕМ API KEY COINGECKO
         string? apiKey = configuration["CoinGecko:ApiKey"];
 
         if (apiKey == null)
@@ -23,19 +24,18 @@ class Program
             throw new Exception("ApiKey не найден в appsettings.json");
         }
         
-        
+        // 3. ПОЛУЧАЕМ НАСТРОЙКИ TELEGRAM
         string botToken = configuration["Telegram:BotToken"]!;
         long chatId = long.Parse(configuration["Telegram:ChatId"]!);
 
+        // 4. СОЗДАЁМ HTTP CLIENT
         HttpClient client = new HttpClient();
-
+        // 5. ПОЛУЧАЕМ ЦЕНЫ С COINGECKO
         CoinGeckoService service = new CoinGeckoService(client, apiKey);
 
         List<PricePoint> prices = await service.GetPricesAsync("bitcoin");
-
-        PatternAnalyzer analyzer = new PatternAnalyzer();
-        
-        Debug.WriteLine("!WasPriceFalling(prices, first)");
+        // 6. АНАЛИЗИРУЕМ ЦЕНЫ
+        PatternAnalyzer analyzer = new PatternAnalyzer(3);
 
         PatternResult pattern = analyzer.FindDoubleBottom(prices);
         
@@ -47,20 +47,7 @@ class Program
 
         calculator.CalculateTradeLevels(prices, pattern);
         
-        
-        Console.WriteLine($"FirstBottomIndex: {pattern.FirstBottomIndex}");
-        Console.WriteLine($"PeakIndex: {pattern.PeakIndex}");
-        Console.WriteLine($"SecondBottomIndex: {pattern.SecondBottomIndex}");
-
-        Console.WriteLine();
-
-        Console.WriteLine($"FirstBottom: {prices[pattern.FirstBottomIndex].Price}");
-        Console.WriteLine($"Peak: {prices[pattern.PeakIndex].Price}");
-        Console.WriteLine($"SecondBottom: {prices[pattern.SecondBottomIndex].Price}");
-        
-        Console.WriteLine($"First = {pattern.FirstBottomIndex}");
-        Console.WriteLine($"Peak = {pattern.PeakIndex}");
-        Console.WriteLine($"Second = {pattern.SecondBottomIndex}");
+        ReportPrinter.Print(prices, pattern);
         
         
         string message =
